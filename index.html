@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Threat Detection Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>AI-Powered Network Threat Detection</h1>
+
+        <div class="stats">
+            <div class="card">
+                <h2 id="threats">0</h2>
+                <p>Threats Detected</p>
+            </div>
+
+            <div class="card">
+                <h2>99.8%</h2>
+                <p>Detection Accuracy</p>
+            </div>
+
+            <div class="card">
+                <h2>ACTIVE</h2>
+                <p>Network Status</p>
+            </div>
+        </div>
+
+        <button onclick="startMonitoring()">
+            Start Monitoring
+        </button>
+
+        <div class="logs" id="logs">
+            <h3>Network Activity Logs</h3>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
